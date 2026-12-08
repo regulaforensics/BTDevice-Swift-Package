@@ -1,18 +1,18 @@
-// swift-tools-version:5.5
+// swift-tools-version:5.7
 import PackageDescription
 
 let package = Package(
     name: "BTDevice",
-    platforms: [.iOS(.v15)],
+    platforms: [.iOS(.v16)],
     products: [
         .library(
             name: "BTDevice",
-            targets: ["BTDeviceStage"]),
+            targets: ["BTDeviceNightly"]),
     ],
     targets: [
         .binaryTarget(
-            name: "BTDeviceStage",
-            url: "https://pods.regulaforensics.com/Stage/BTDeviceStage/9.11.956/BTDeviceStage-9.11.956.zip",
-            checksum: "04f980cf4fa57f7e5ebdee03eb8cefba061d3d025ad44508b570d2aceda7bfd4"),
+            name: "BTDeviceNightly",
+            url: "https://pods.regulaforensics.com/Nightly/BTDeviceNightly/9.11.957/BTDeviceNightly-9.11.957.zip",
+            checksum: "48bcb19a35ba9ac91a6ec78c4170cbadc53045688c4986a86ebf4a14998e1bb4"),
     ]
 )
