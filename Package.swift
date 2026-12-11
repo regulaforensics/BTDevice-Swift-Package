@@ -12,7 +12,7 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "BTDeviceNightly",
-            url: "https://pods.regulaforensics.com/Nightly/BTDeviceNightly/9.12.967/BTDeviceNightly-9.12.967.zip",
-            checksum: "40d8dd68dede880ebb9078f787021fac4b47af50a4de2623495d7642e5e089ab"),
+            url: "https://pods.regulaforensics.com/Nightly/BTDeviceNightly/9.12.969/BTDeviceNightly-9.12.969.zip",
+            checksum: "eacc0809b4792b2fae029f4e1f8bd9e5011baa199e16c6ff4f4958e668bc8100"),
     ]
 )
