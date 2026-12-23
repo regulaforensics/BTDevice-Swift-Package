@@ -12,7 +12,7 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "BTDeviceStage",
-            url: "https://pods.regulaforensics.com/Stage/BTDeviceStage/9.12.999/BTDeviceStage-9.12.999.zip",
-            checksum: "c1a68a649681ebecc323d021c4e36e0863f28ed6afe0d74d007745eae6da53eb"),
+            url: "https://pods.regulaforensics.com/Stage/BTDeviceStage/9.12.1000/BTDeviceStage-9.12.1000.zip",
+            checksum: "e3dc70c6792214e659adfd5861fa846c770cd413200632f422ff02701d26e5a6"),
     ]
 )
