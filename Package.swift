@@ -7,12 +7,12 @@ let package = Package(
     products: [
         .library(
             name: "BTDevice",
-            targets: ["BTDeviceStage"]),
+            targets: ["BTDeviceNightly"]),
     ],
     targets: [
         .binaryTarget(
-            name: "BTDeviceStage",
-            url: "https://pods.regulaforensics.com/Stage/BTDeviceStage/9.13.1008/BTDeviceStage-9.13.1008.zip",
-            checksum: "c4d770583259364e759d9bdc2751fb5310e6a2addd0000b67739aeea7e808782"),
+            name: "BTDeviceNightly",
+            url: "https://pods.regulaforensics.com/Nightly/BTDeviceNightly/9.13.1009/BTDeviceNightly-9.13.1009.zip",
+            checksum: "3998bd332e598901c0f2e111177243ed1cc91873fee54339ae81c9ca2544bc07"),
     ]
 )
